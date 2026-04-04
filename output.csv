@@ -1,3 +1,3 @@
-name,score,similarity,flag,tier
-Aarti,25,0.38299620151519775,Human,Fast-Track
-Rahul,-5,0.3204113841056824,Human,Reject
+name,score,ai_score,cosine_similarity,flag,tier
+Aarti,20,0.2,0.276,Human,Review
+Rahul,-6,0.4,0.296,AI Suspected,Review (AI Flag)
